@@ -1,0 +1,10 @@
+# ignore environment variables and local configuration files
+*.env*
+.env*
+.env
+
+.vscode/
+.venv/
+
+
+
